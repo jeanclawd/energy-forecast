@@ -1,0 +1,54 @@
+{
+  "target": "load",
+  "features": [
+    "zone_id",
+    "hour",
+    "dow",
+    "doy_sin",
+    "doy_cos",
+    "temperature_2m",
+    "apparent_temperature",
+    "relative_humidity_2m",
+    "wind_speed_10m",
+    "shortwave_radiation",
+    "cloud_cover",
+    "month",
+    "is_holiday",
+    "is_weekend",
+    "bridge",
+    "load_lag48",
+    "load_lag168",
+    "load_mean168",
+    "temp_mean24",
+    "temp_mean72"
+  ],
+  "n_rows": 232440,
+  "train_start": "2024-10-05 05:00:00",
+  "train_end": "2026-12-21 12:00:00",
+  "holdout": {
+    "lgbm": {
+      "mae": 217.17329884492648,
+      "rmse": 289.7843312638837,
+      "wape": 0.04211237278070533,
+      "n": 8064
+    },
+    "xgb": {
+      "mae": 220.65965443565733,
+      "rmse": 293.55463696210654,
+      "wape": 0.04278841678364599,
+      "n": 8064
+    },
+    "ensemble": {
+      "mae": 216.82543854449423,
+      "rmse": 289.07428006438596,
+      "wape": 0.04204491871187953,
+      "n": 8064
+    },
+    "naive": {
+      "mae": 527.481429811508,
+      "rmse": 707.0951706339758,
+      "wape": 0.1022846488277701,
+      "n": 8064
+    }
+  }
+}
